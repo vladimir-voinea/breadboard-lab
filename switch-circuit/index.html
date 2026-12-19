@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a switch works in a simple LED circuit | Breadboard</title>
+<meta name="description" content="Turn an LED on and off by changing the path that current can follow. Play free circuit puzzles and learn electronics in your browser.">
+<link rel="canonical" href="https://breadboard.parallaxtech.ro/switch-circuit/">
+<meta property="og:title" content="How a switch works in a simple LED circuit">
+<meta property="og:description" content="Turn an LED on and off by changing the path that current can follow.">
+<meta property="og:url" content="https://breadboard.parallaxtech.ro/switch-circuit/">
+<meta property="og:image" content="https://breadboard.parallaxtech.ro/preview.png">
+<link rel="icon" href="/icon.jpg">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../lab.css">
+<script type="module" src="../lab.js"></script>
+</head>
+<body>
+<header class="mast">
+  <a class="brand" href="../"><img src="/icon.jpg" width="40" height="40" alt="">Breadboard</a>
+  <a class="download" href="#app">Get the app ↓</a>
+</header>
+<main>
+  <div class="sheet">
+    <div class="intro">
+      <span class="kicker">Circuit 3 of 5 &nbsp; / &nbsp; Free lab</span>
+      <h1>Take control of <em>the light.</em></h1>
+      <p>Turn an LED on and off by changing the path that current can follow.</p>
+      <a href="#explanation">What does a switch actually do?</a>
+    </div>
+    <div>
+      <div id="lab" data-lesson="switch"></div>
+      <noscript>Turn on JavaScript to play, or read the worked example below.</noscript>
+      <div class="reward" hidden>Circuit solved! <a href="../voltage-divider/">Next: Divide voltage →</a></div>
+    </div>
+  </div>
+  <nav class="sequence" aria-label="Circuit lessons">
+    <a href="../"><b>01</b>Light an LED</a>
+    <a href="../led-resistor/"><b>02</b>Protect the LED</a>
+    <a href="../switch-circuit/" aria-current="page"><b>03</b>Wire a switch</a>
+    <a href="../voltage-divider/"><b>04</b>Divide voltage</a>
+    <a href="../transistor-switch/"><b>05</b>Drive a transistor</a>
+  </nav>
+  <article class="notes" id="explanation">
+    <h2>What does a switch actually do?</h2>
+    <p>Closing a switch joins its contacts. Opening it separates them. In a simple series circuit, breaking the loop anywhere stops current everywhere in that loop. The switch does not have to sit next to the battery.</p>
+    <h3>Series or parallel?</h3>
+    <p>Imagine a second switch. Put the switches one after the other and both must close for the LED to light. Put them on separate branches between the same two points and either can complete the loop. These arrangements behave like AND and OR gates.</p>
+    <p>If a switch seems to do nothing, trace a path around it. A wire bypassing the contacts keeps the circuit closed. Never place a switch directly across the supply.</p>
+    <a class="advance" href="../voltage-divider/">Next: Divide voltage →</a>
+  </article>
+  <section class="store" id="app">
+    <div>
+      <h2>From one LED to 130 puzzles</h2>
+      <p>Build relays, motors and seven-segment displays in Breadboard for iPhone and iPad. Try it free. One purchase unlocks all 130 levels, the step-by-step solver and the handbook. No ads or subscription.</p>
+    </div>
+    <a class="download" href="https://apps.apple.com/app/apple-store/id6793884070?pt=125834917&amp;ct=web-switch&amp;mt=8">View on the App Store ↗</a>
+    <img class="qr" src="../app-store.png" alt="Scan with an iPhone or iPad to open the App Store" width="132" height="132" loading="lazy">
+  </section>
+</main>
+<footer class="foot"><a href="https://parallaxtech.ro/">Parallax Technologies</a><span>Simplified teaching models · Not for design validation</span><a href="https://parallaxtech.ro/privacy.html">Privacy</a></footer>
+<script type="module" src="../workbook.js"></script>
+</body>
+</html>

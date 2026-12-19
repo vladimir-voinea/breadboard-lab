@@ -1,0 +1,43 @@
+* { box-sizing: border-box }
+:root { color: #30251d; background: #faf6ea; font: 100%/1.55 system-ui, sans-serif; --accent: #a63d12; --rule: #d7cebb; --paper: #fffcf4 }
+body { margin: 0; background: radial-gradient(#624b2614 .8px, transparent 1px) 50% 0 / 16px 16px }
+body > * { width: min(74rem, 92%); margin-inline: auto }
+a { color: inherit; text-underline-offset: .24em }
+a:hover { color: var(--accent) }
+:focus-visible { outline: 3px solid #00658a; outline-offset: 4px }
+.mast, .foot, .brand, .store { display: flex; align-items: center; gap: .75rem }
+.mast, .foot, .store { justify-content: space-between; padding-block: 1.15rem; flex-wrap: wrap }
+.mast { border-bottom: 1px solid var(--rule) }
+.brand { font: bold 1.65rem Georgia, serif; text-decoration: none; letter-spacing: -.05em }
+.brand img { border-radius: 24% }
+.download, .advance { display: inline-block; padding: .8rem 1.2rem; background: #30251d; color: white; font-weight: 650; text-decoration: none; border-radius: .65rem; font-size: .94rem }
+.download:hover, .advance:hover { background: var(--accent); color: white }
+.sheet { display: grid; grid-template-columns: minmax(0, .84fr) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(2rem, 5vw, 4rem) }
+.kicker, .sequence b, .foot { font: 700 .8rem/1.5 ui-monospace, monospace; color: var(--accent); letter-spacing: .075em; text-transform: uppercase }
+.intro h1, .notes h2, .store h2 { font: 700 clamp(2.6rem, 1.4rem + 4vw, 5.2rem)/1 Georgia, serif; letter-spacing: -.055em; margin: .25em 0; text-wrap: balance }
+.intro em { color: var(--accent) }
+.intro p { font-size: 1.15rem; max-width: 39ch; color: #5e4d3e }
+.sequence { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .65rem }
+.sequence a { background: var(--paper); padding: 1rem; text-decoration: none; font-weight: 650; border: 1px solid var(--rule); border-radius: .65rem }
+.sequence b { display: block; margin-bottom: .35rem }
+.sequence a[aria-current], .sequence a:hover { background: #ffebcf; border-color: var(--accent) }
+.notes { margin: 3rem auto; max-width: 42rem; font-size: 1.1rem }
+.notes h2, .store h2 { font-size: clamp(1.75rem, 1rem + 2vw, 2.45rem); line-height: 1.1 }
+.notes h3 { margin-bottom: -.5em }
+.notes p, .store p { color: #514638 }
+.store { border-block: 1px solid var(--rule); padding-block: 2rem }
+.store p { max-width: 63ch; margin: .6rem 0 }
+.foot { color: #665344; font-weight: 500; text-transform: none }
+.reward { margin-top: 1rem; color: #1d5e40; font-weight: bold }
+.reward a { margin-left: .5rem }
+.qr { border-radius: .5rem }
+@media (max-width: 68rem) { .qr { display: none } }
+@media (max-width: 54rem) {
+  .sheet { grid-template-columns: 1fr; gap: .6rem; padding-block: 1.5rem; max-width: 38rem; margin: auto }
+  .intro p { font-size: 1rem; margin-block: .75rem; max-width: none }
+  .intro h1 { font-size: clamp(2rem, 1.5rem + 4vw, 3.5rem) }
+  .sequence { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .sequence a { padding: .75rem; font-size: .9rem }
+  .mast .download { padding: .65rem .85rem; font-size: .83rem }
+  .brand { font-size: 1.3rem; gap: .5rem }
+}

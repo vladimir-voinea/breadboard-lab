@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How an NPN transistor works as a switch | Breadboard</title>
+<meta name="description" content="Use a small control current to switch a larger current through an LED. Play free circuit puzzles and learn electronics in your browser.">
+<link rel="canonical" href="https://breadboard.parallaxtech.ro/transistor-switch/">
+<meta property="og:title" content="How an NPN transistor works as a switch">
+<meta property="og:description" content="Use a small control current to switch a larger current through an LED.">
+<meta property="og:url" content="https://breadboard.parallaxtech.ro/transistor-switch/">
+<meta property="og:image" content="https://breadboard.parallaxtech.ro/preview.png">
+<link rel="icon" href="/icon.jpg">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../lab.css">
+<script type="module" src="../lab.js"></script>
+</head>
+<body>
+<header class="mast">
+  <a class="brand" href="../"><img src="/icon.jpg" width="40" height="40" alt="">Breadboard</a>
+  <a class="download" href="#app">Get the app ↓</a>
+</header>
+<main>
+  <div class="sheet">
+    <div class="intro">
+      <span class="kicker">Circuit 5 of 5 &nbsp; / &nbsp; Free lab</span>
+      <h1>Switch with a <em>signal.</em></h1>
+      <p>Use a small control current to switch a larger current through an LED.</p>
+      <a href="#explanation">How does an NPN transistor switch an LED?</a>
+    </div>
+    <div>
+      <div id="lab" data-lesson="transistor"></div>
+      <noscript>Turn on JavaScript to play, or read the worked example below.</noscript>
+      <div class="reward" hidden>Last circuit solved! <a href="https://apps.apple.com/app/apple-store/id6793884070?pt=125834917&amp;ct=web-transistor&amp;mt=8">Explore 130 levels on the App Store →</a></div>
+    </div>
+  </div>
+  <nav class="sequence" aria-label="Circuit lessons">
+    <a href="../"><b>01</b>Light an LED</a>
+    <a href="../led-resistor/"><b>02</b>Protect the LED</a>
+    <a href="../switch-circuit/"><b>03</b>Wire a switch</a>
+    <a href="../voltage-divider/"><b>04</b>Divide voltage</a>
+    <a href="../transistor-switch/" aria-current="page"><b>05</b>Drive a transistor</a>
+  </nav>
+  <article class="notes" id="explanation">
+    <h2>How does an NPN transistor switch an LED?</h2>
+    <p>In a low-side switch, the emitter connects to ground. The LED and its series resistor sit between the positive supply and the collector. A separate resistor limits the current going into the base.</p>
+    <h3>Two paths, one control</h3>
+    <p>With the base held at ground the transistor is off. Raise the input enough and current flows from base to emitter. The transistor can now conduct from collector to emitter, completing the LED circuit. Once the transistor is fully on, the supply and LED resistor largely determine the LED current.</p>
+    <p>More base current does not mean unlimited light. Real transistors have different gains and pin orders. Check the part’s datasheet and use resistors in both paths.</p>
+    <a class="advance" href="#app">Continue in the app →</a>
+  </article>
+  <section class="store" id="app">
+    <div>
+      <h2>From one LED to 130 puzzles</h2>
+      <p>Build relays, motors and seven-segment displays in Breadboard for iPhone and iPad. Try it free. One purchase unlocks all 130 levels, the step-by-step solver and the handbook. No ads or subscription.</p>
+    </div>
+    <a class="download" href="https://apps.apple.com/app/apple-store/id6793884070?pt=125834917&amp;ct=web-transistor&amp;mt=8">View on the App Store ↗</a>
+    <img class="qr" src="../app-store.png" alt="Scan with an iPhone or iPad to open the App Store" width="132" height="132" loading="lazy">
+  </section>
+</main>
+<footer class="foot"><a href="https://parallaxtech.ro/">Parallax Technologies</a><span>Simplified teaching models · Not for design validation</span><a href="https://parallaxtech.ro/privacy.html">Privacy</a></footer>
+<script type="module" src="../workbook.js"></script>
+</body>
+</html>
